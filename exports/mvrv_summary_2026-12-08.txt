@@ -1,33 +1,33 @@
 
 === CURRENT STATUS ===
-MVRV date: 2026-12-07
-Latest BTC price date: 2026-12-07
-MVRV: 0.880
-Rolling MVRV z (365d): -2.932
+MVRV date: 2026-12-08
+Latest BTC price date: 2026-12-08
+MVRV: 0.919
+Rolling MVRV z (365d): -2.671
 Rolling z position: Far below 1y mean
   Note: rolling z = (MVRV - trailing 365d mean) / population std of MVRV. This is NOT the
   conventional 'MVRV Z-Score' ((market cap - realized cap) / std of market cap).
-MA20: 1.090
-MA50: 1.287
-MA200: 1.324
+MA20: 1.078
+MA50: 1.276
+MA200: 1.322
 MA alignment: MA20 < MA50 < MA200
-MVRV ROC 30d: -37.4%
-MVRV ROC 90d: -40.6%
-BTC price on MVRV date: $47,439
+MVRV ROC 30d: -34.6%
+MVRV ROC 90d: -37.9%
+BTC price on MVRV date: $47,888
 Dataset MVRV peak: 8.046 on 2010-11-08
 Dataset MVRV low: 0.404 on 2011-10-21
-Dataset mean MVRV: 1.846
-Data range: 2010-10-09 to 2026-12-07
-Daily observations: 5,904
+Dataset mean MVRV: 1.845
+Data range: 2010-10-09 to 2026-12-08
+Daily observations: 5,905
 Completed cycles used for fitting: C1, C2, C3
 
 === CURRENT CYCLE POSITION ===
 Current cycle: C4 (2024–2028 (est.))
-Cycle position: 66.9%
+Cycle position: 67.0%
 Cycle MVRV peak so far: 2.730 on 2024-11-22
-Current MVRV vs cycle peak: 32% of cycle peak
-Days in current cycle: 962
-Current drawdown from cycle MVRV peak: -67.8%
+Current MVRV vs cycle peak: 34% of cycle peak
+Days in current cycle: 963
+Current drawdown from cycle MVRV peak: -66.3%
 
 === CYCLE SUMMARY  (peak = highest MVRV within 2y of the halving; trough = lowest MVRV after that peak) ===
 
@@ -59,7 +59,7 @@ Cycle 4 (2024–2028 (est.)) — open, values provisional:
   Peak MVRV: 2.730 on 2024-11-22
   Trough MVRV: 0.861 on 2026-12-06
   Peak-to-trough range: 68% compression
-  Days of data: 962
+  Days of data: 963
   BTC price at MVRV peak: $99,013
   BTC price at MVRV trough: $46,406
 
@@ -202,7 +202,7 @@ Cycle 4:
   2026-05-31 Death cross: C4 · MVRV 1.367 · $73,568
   2026-07-20 Golden cross: C4 · MVRV 1.223 · $65,213
   2026-10-26 Death cross: C4 · MVRV 1.483 · $80,006
-Last crossover: Death cross on 2026-10-26 (42d before latest data)
+Last crossover: Death cross on 2026-10-26 (43d before latest data)
 Current MA20 vs MA50: MA20 below MA50
 
 === ZONE ANALYSIS — Days in each MVRV zone per cycle ===
@@ -244,17 +244,17 @@ Cycle 3:
   Avg BTC price in Above 3.0: $48,656
 
 Cycle 4:
-  Below 1.0: 4d (0%)
+  Below 1.0: 5d (1%)
   1.0-1.5: 269d (28%)
   1.5-2.0: 261d (27%)
   2.0-3.0: 428d (44%)
   Above 3.0: 0d (0%)
-  Avg BTC price in Below 1.0: $45,571
+  Avg BTC price in Below 1.0: $46,028
   Avg BTC price in 1.0-1.5: $69,915
   Avg BTC price in 1.5-2.0: $80,538
   Avg BTC price in 2.0-3.0: $93,370
 
-Current MVRV zone: Below 1.0 (MVRV 0.880)
+Current MVRV zone: Below 1.0 (MVRV 0.919)
 
 === PRICE PEAK DIVERGENCE — MVRV peak vs BTC price top (highest close within 2y of the halving) ===
 
@@ -345,22 +345,22 @@ Cycle 4 (open — provisional):
   C6 trough (log/linear): 0.925 / 1.138
   * '—' = the fit extrapolates to zero or below. Few data points: treat as illustration only.
 
-=== PRICE SCENARIOS — current cycle, as of 2026-12-07 ===
+=== PRICE SCENARIOS — current cycle, as of 2026-12-08 ===
 
   --- CEILING MODELS ---
   MVRV Upside: $125,927  [n=3 · conditional, not in ensemble]
   Halving Multiplier: $308,116  [n=3 · in ensemble]
   ATH Multiplier: $77,999  [n=2 · in ensemble]
-  MVRV x Realized Price: $182,427  [n=3 · in ensemble]
+  MVRV x Realized Price: $176,322  [n=3 · in ensemble]
 
-  Ceiling ensemble (median): $182,427
+  Ceiling ensemble (median): $176,322
   Ceiling model spread: $77,999 – $308,116  (not a probability interval)
 
   --- FLOOR MODELS ---
   MVRV Downside: $46,406  [n=3 · conditional, not in ensemble]
   Halving Floor Ratio: $74,090  [n=3 · in ensemble]
   Bottom Multiplier: $30,658  [n=2 · in ensemble]
-  MVRV Trough x Realized Price: $45,324  [n=3 · extra scenario, not in ensemble]
+  MVRV Trough x Realized Price: $43,807  [n=3 · extra scenario, not in ensemble]
 
   Floor ensemble (median): $52,374
   Floor model spread: $30,658 – $74,090  (not a probability interval)
@@ -423,16 +423,16 @@ Quality labels (good <20% · ok <40% · poor) are shown only when n >= 3.
       Bottom Multiplier: $30,658 · -28.7%
       Floor ensemble: $52,374 · +21.7%
 
-=== VALUATION ZONE — each measure vs its previous 4 years, as of 2026-12-07 ===
+=== VALUATION ZONE — each measure vs its previous 4 years, as of 2026-12-08 ===
 Zone (MVRV vs its previous 4 years): Very cheap
-  MVRV: 0.88 · cheaper than 97.7% of the last 4 years (Very cheap)
-  Price / 200-week average: 0.69 · cheaper than 98.6% of the last 4 years (Very cheap)
-  Mayer multiple (price / 200-day average): 0.67 · cheaper than 99.3% of the last 4 years (Very cheap)
+  MVRV: 0.92 · cheaper than 97.5% of the last 4 years (Very cheap)
+  Price / 200-week average: 0.70 · cheaper than 98.2% of the last 4 years (Very cheap)
+  Mayer multiple (price / 200-day average): 0.68 · cheaper than 98.9% of the last 4 years (Very cheap)
 
   --- WHAT THE NEXT 12 MONTHS LOOKED LIKE (by MVRV zone, daily starts) ---
   Very cheap: median +127% · middle 80% +86% to +173% · up 100% of 69 days in 5 separate episodes · cycles C1, C2, C3
   Cheap: median +73% · middle 80% -7% to +174% · up 88% of 703 days in 6 separate episodes · cycles C1, C2, C3
-  Normal: median +85% · middle 80% -54% to +608% · up 67% of 3,207 days in 15 separate episodes · cycles pre-C1, C1, C2, C3, C4
+  Normal: median +85% · middle 80% -54% to +608% · up 67% of 3,208 days in 15 separate episodes · cycles pre-C1, C1, C2, C3, C4
   Overheated: median +16% · middle 80% -65% to +629% · up 58% of 671 days in 12 separate episodes · cycles C1, C2, C3, C4
   Very overheated: median -12% · middle 80% -76% to +226% · up 42% of 159 days in 6 separate episodes · cycles C1, C2, C3
 
@@ -443,7 +443,7 @@ Zone (MVRV vs its previous 4 years): Very cheap
   C1 2012-11-28 → 2016-07-08 (DCA ×5.59): S1 -1.0% · S2 -14.6% · S3 -44.6%
   C2 2016-07-09 → 2020-05-10 (DCA ×3.67): S1 -5.0% · S2 -21.1% · S3 -51.4%
   C3 2020-05-11 → 2024-04-19 (DCA ×2.56): S1 +3.5% · S2 +7.4% · S3 -2.5%
-  C4 2024-04-20 → 2026-12-07 (DCA ×0.60): S1 +3.3% · S2 +11.6% · S3 +6.8%
+  C4 2024-04-20 → 2026-12-08 (DCA ×0.60): S1 +3.3% · S2 +11.6% · S3 +6.8%
 
   --- TRACKED HYPOTHESIS (registered 2026-11-22) ---
   Weekly buys scaled by price / 200-week average (2× in its cheapest 20% of the last 4 years, 0.5× in its dearest 20%, else 1×) beat plain weekly DCA.
@@ -461,9 +461,9 @@ Zone (MVRV vs its previous 4 years): Very cheap
       source: https://mempool.space/block/630000 · https://blockstream.info/block-height/630000
   C4 halving: 2024-04-20 00:09:27 UTC · block 840,000 [latest observed cycle · 67% of estimated interval]
       source: https://mempool.space/block/840000 · https://blockstream.info/block-height/840000
-  C5 halving: ~2028-03-26 (estimate) · block 1,050,000 [estimated boundary — unconfirmed · 475d from latest data]
-  C6 halving: ~2032-02-15 (estimate) · block 1,260,000 [estimated boundary — unconfirmed · 1,896d from latest data]
-  C7 halving: ~2036-01-10 (estimate) · block 1,470,000 [estimated boundary — unconfirmed · 3,321d from latest data]
+  C5 halving: ~2028-03-26 (estimate) · block 1,050,000 [estimated boundary — unconfirmed · 474d from latest data]
+  C6 halving: ~2032-02-15 (estimate) · block 1,260,000 [estimated boundary — unconfirmed · 1,895d from latest data]
+  C7 halving: ~2036-01-10 (estimate) · block 1,470,000 [estimated boundary — unconfirmed · 3,320d from latest data]
   Sources: halving block timestamps from mempool.space and Blockstream (cross-checked).
   Future dates are estimates, not on-chain facts, until the block is mined and both explorers agree.
 
@@ -475,6 +475,6 @@ professional financial analysis.
 
 NOT FINANCIAL ADVICE. Do your own research.
 ============================================================
-Generated: 2026-12-07
+Generated: 2026-12-08
 Tip: paste this file into any AI assistant to ask questions
 about Bitcoin MVRV cycles and what the data might mean.
