@@ -1,7 +1,7 @@
 
 === CURRENT STATUS ===
 MVRV date: 2026-12-09
-Latest BTC price date: 2026-12-09
+Latest BTC price date: 2026-12-10
 MVRV: 0.918
 Rolling MVRV z (365d): -2.647
 Rolling z position: Far below 1y mean
@@ -13,7 +13,7 @@ MA200: 1.319
 MA alignment: MA20 < MA50 < MA200
 MVRV ROC 30d: -34.0%
 MVRV ROC 90d: -37.4%
-BTC price on MVRV date: $47,997
+BTC price on MVRV date: $50,431
 Dataset MVRV peak: 8.046 on 2010-11-08
 Dataset MVRV low: 0.404 on 2011-10-21
 Dataset mean MVRV: 1.845
@@ -249,7 +249,7 @@ Cycle 4:
   1.5-2.0: 261d (27%)
   2.0-3.0: 428d (44%)
   Above 3.0: 0d (0%)
-  Avg BTC price in Below 1.0: $46,256
+  Avg BTC price in Below 1.0: $46,662
   Avg BTC price in 1.0-1.5: $69,915
   Avg BTC price in 1.5-2.0: $80,538
   Avg BTC price in 2.0-3.0: $93,370
@@ -351,16 +351,16 @@ Cycle 4 (open — provisional):
   MVRV Upside: $125,927  [n=3 · conditional, not in ensemble]
   Halving Multiplier: $308,116  [n=3 · in ensemble]
   ATH Multiplier: $77,999  [n=2 · in ensemble]
-  MVRV x Realized Price: $176,894  [n=3 · in ensemble]
+  MVRV x Realized Price: $185,863  [n=3 · in ensemble]
 
-  Ceiling ensemble (median): $176,894
+  Ceiling ensemble (median): $185,863
   Ceiling model spread: $77,999 – $308,116  (not a probability interval)
 
   --- FLOOR MODELS ---
   MVRV Downside: $46,406  [n=3 · conditional, not in ensemble]
   Halving Floor Ratio: $74,090  [n=3 · in ensemble]
   Bottom Multiplier: $30,658  [n=2 · in ensemble]
-  MVRV Trough x Realized Price: $43,949  [n=3 · extra scenario, not in ensemble]
+  MVRV Trough x Realized Price: $46,178  [n=3 · extra scenario, not in ensemble]
 
   Floor ensemble (median): $52,374
   Floor model spread: $30,658 – $74,090  (not a probability interval)
@@ -426,13 +426,13 @@ Quality labels (good <20% · ok <40% · poor) are shown only when n >= 3.
 === VALUATION ZONE — each measure vs its previous 4 years, as of 2026-12-09 ===
 Zone (MVRV vs its previous 4 years): Very cheap
   MVRV: 0.92 · cheaper than 97.5% of the last 4 years (Very cheap)
-  Price / 200-week average: 0.70 · cheaper than 98.0% of the last 4 years (Very cheap)
-  Mayer multiple (price / 200-day average): 0.68 · cheaper than 98.8% of the last 4 years (Very cheap)
+  Price / 200-week average: 0.74 · cheaper than 97.4% of the last 4 years (Very cheap)
+  Mayer multiple (price / 200-day average): 0.72 · cheaper than 97.5% of the last 4 years (Very cheap)
 
   --- WHAT THE NEXT 12 MONTHS LOOKED LIKE (by MVRV zone, daily starts) ---
   Very cheap: median +127% · middle 80% +86% to +173% · up 100% of 69 days in 5 separate episodes · cycles C1, C2, C3
   Cheap: median +73% · middle 80% -7% to +174% · up 88% of 703 days in 6 separate episodes · cycles C1, C2, C3
-  Normal: median +85% · middle 80% -54% to +608% · up 67% of 3,209 days in 15 separate episodes · cycles pre-C1, C1, C2, C3, C4
+  Normal: median +85% · middle 80% -54% to +608% · up 67% of 3,210 days in 15 separate episodes · cycles pre-C1, C1, C2, C3, C4
   Overheated: median +16% · middle 80% -65% to +629% · up 58% of 671 days in 12 separate episodes · cycles C1, C2, C3, C4
   Very overheated: median -12% · middle 80% -76% to +226% · up 42% of 159 days in 6 separate episodes · cycles C1, C2, C3
 
@@ -475,6 +475,6 @@ professional financial analysis.
 
 NOT FINANCIAL ADVICE. Do your own research.
 ============================================================
-Generated: 2026-12-09
+Generated: 2026-12-10
 Tip: paste this file into any AI assistant to ask questions
 about Bitcoin MVRV cycles and what the data might mean.
