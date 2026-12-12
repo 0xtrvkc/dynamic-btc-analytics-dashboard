@@ -1,7 +1,7 @@
 
 === CURRENT STATUS ===
 MVRV date: 2026-12-09
-Latest BTC price date: 2026-12-11
+Latest BTC price date: 2026-12-12
 MVRV: 0.918
 Rolling MVRV z (365d): -2.647
 Rolling z position: Far below 1y mean
@@ -432,7 +432,7 @@ Zone (MVRV vs its previous 4 years): Very cheap
   --- WHAT THE NEXT 12 MONTHS LOOKED LIKE (by MVRV zone, daily starts) ---
   Very cheap: median +127% · middle 80% +86% to +173% · up 100% of 69 days in 5 separate episodes · cycles C1, C2, C3
   Cheap: median +73% · middle 80% -7% to +174% · up 88% of 703 days in 6 separate episodes · cycles C1, C2, C3
-  Normal: median +85% · middle 80% -54% to +608% · up 67% of 3,211 days in 15 separate episodes · cycles pre-C1, C1, C2, C3, C4
+  Normal: median +85% · middle 80% -54% to +608% · up 67% of 3,212 days in 15 separate episodes · cycles pre-C1, C1, C2, C3, C4
   Overheated: median +16% · middle 80% -65% to +629% · up 58% of 671 days in 12 separate episodes · cycles C1, C2, C3, C4
   Very overheated: median -12% · middle 80% -76% to +226% · up 42% of 159 days in 6 separate episodes · cycles C1, C2, C3
 
@@ -475,6 +475,6 @@ professional financial analysis.
 
 NOT FINANCIAL ADVICE. Do your own research.
 ============================================================
-Generated: 2026-12-11
+Generated: 2026-12-12
 Tip: paste this file into any AI assistant to ask questions
 about Bitcoin MVRV cycles and what the data might mean.
